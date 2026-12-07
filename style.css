@@ -1,4 +1,3 @@
-
 /* =====================================
    1. RESET & GLOBAL
 ===================================== */
@@ -1282,5 +1281,125 @@ a {
         width: 40px;
         height: 40px;
         min-width: 40px;
+    }
+}
+
+
+/* =====================================
+   PROJECTS SECTION
+===================================== */
+
+.projects-section {
+    background: var(--cream);
+}
+
+.projects-intro {
+    color: var(--muted);
+    font-size: 12px;
+    line-height: 1.9;
+    max-width: 570px;
+    margin-top: -20px;
+    margin-bottom: 30px;
+}
+
+.projects-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 18px;
+}
+
+.project-card {
+    position: relative;
+    background: var(--white);
+    border: 1px solid var(--border);
+    border-radius: 6px;
+    padding: 28px;
+    transition: all 0.3s ease;
+    overflow: hidden;
+}
+
+.project-card:hover {
+    transform: translateY(-5px);
+    border-color: var(--gold);
+    box-shadow: 0 12px 28px rgba(25, 42, 61, 0.07);
+}
+
+.project-number {
+    position: absolute;
+    top: 20px;
+    right: 23px;
+    color: #e8e1d4;
+    font-family: 'Playfair Display', serif;
+    font-size: 30px;
+    font-weight: 700;
+}
+
+.project-category {
+    display: inline-block;
+    color: var(--gold);
+    font-size: 9px;
+    font-weight: 700;
+    letter-spacing: 1.7px;
+    margin-bottom: 13px;
+}
+
+.project-card h3 {
+    color: var(--navy);
+    font-family: 'Playfair Display', serif;
+    font-size: 21px;
+    margin-bottom: 10px;
+}
+
+.project-card p {
+    color: var(--muted);
+    font-size: 11px;
+    line-height: 1.9;
+    min-height: 62px;
+}
+
+.project-tags {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 7px;
+    margin-top: 18px;
+    margin-bottom: 20px;
+}
+
+.project-tags span {
+    background: #f5f2eb;
+    color: #647181;
+    border: 1px solid #e8e1d4;
+    border-radius: 20px;
+    padding: 6px 10px;
+    font-size: 9px;
+}
+
+.project-link {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    color: var(--navy);
+    font-size: 11px;
+    font-weight: 700;
+    border-bottom: 1px solid var(--gold);
+    padding-bottom: 5px;
+    transition: 0.3s;
+}
+
+.project-link span {
+    color: var(--gold);
+}
+
+.project-link:hover {
+    color: var(--gold);
+}
+
+@media screen and (max-width: 768px) {
+    .projects-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .project-card p {
+        min-height: 0;
     }
 }
